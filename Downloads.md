@@ -3,16 +3,15 @@
 |:-------------|:----------------|:------------------|
 | [libuda-3.4.1-0.1034.el6.x86\_64.rpm](https://www.mellanox.com/downloads/UDA/libuda-3.4.1-0.1034.el6.x86_64.rpm) | UDA 3.4.1 | [Quick Start](http://www.mellanox.com/related-docs/prod_acceleration_software/Mellanox_Unstructured_Data_Acceleration_(UDA)_Quick_Start_Guide_v3_4_1.pdf) | [Release Notes](http://www.mellanox.com/related-docs/prod_acceleration_software/Mellanox_Unstructured_Data_Acceleration_(UDA)_Release_Notes_v3_4_1.pdf) |
 
-# Older Versions #
+## Older Versions ##
 | **Filename** | **Description** | **Documentation** |
 |:-------------|:----------------|:------------------|
 | [libuda-3.4.0-0.1031.el6.x86\_64.rpm](https://www.mellanox.com/downloads/UDA/libuda-3.4.0-0.1031.el6.x86_64.rpm) | UDA 3.4.0 (GA)  | [Quick Start](http://www.mellanox.com/related-docs/prod_acceleration_software/Mellanox_UDA_Quick_Start_Guide_v3_4_0.pdf) | [Release Notes](http://www.mellanox.com/related-docs/prod_acceleration_software/Mellanox_UDA_Release_Notes_v3_4_0.pdf) | [Cloudera Manager Guide](http://www.mellanox.com/related-docs/prod_acceleration_software/Configuring_UDA_with_Cloudera_Manager.pdf) |
 | [libuda-3.3.2-0.977.el6.x86\_64.rpm](https://www.mellanox.com/downloads/UDA/libuda-3.3.2-0.977.el6.x86_64.rpm) | UDA 3.3.2 (GA) | [Quick Start](http://www.mellanox.com/related-docs/prod_acceleration_software/Mellanox_UDA_Quick_Start_Guide_v3_2_2-0.pdf) | [Release Notes](http://www.mellanox.com/related-docs/prod_acceleration_software/Mellanox_UDA_Release_Notes_v3_2_2-0.pdf) |
 | [libuda-3.2.2-0.932.el6.x86\_64.rpm](https://www.mellanox.com/downloads/UDA/libuda-3.2.2-0.932.el6.x86_64.rpm) | UDA 3.2.2 (GA) | N/A |
-
 | [libuda-3.1.9-0.826.el6.x86\_64.rpm](https://www.mellanox.com/downloads/UDA/libuda-3.1.9-0.826.el6.x86_64.rpm) | UDA 3.1.9 (GA) | N/A |
 
-# Patches #
+## Patches ##
 | **Filename** | **Description** |
 |:-------------|:----------------|
 | [MAPREDUCE-5329.patch](https://www.mellanox.com/downloads/UDA/MAPREDUCE-5329.patch) | Pluggability patch for Hadoop 2.x  |
